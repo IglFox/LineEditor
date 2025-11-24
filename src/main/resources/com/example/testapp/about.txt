@@ -1,0 +1,19 @@
+Line Editor - Laboratory Work №6
+
+СОЗДАНИЕ ПРОЕКТА С GUI С ИСПОЛЬЗОВАНИЕМ JAVAFX
+
+В настоящей лабораторной работе разработано приложение, обладающее графическим интерфейсом с использованием средств библиотеки JavaFX.
+
+ОПЕРАЦИИ С КОМПОНЕНТАМИ TEXTFIELD:
+
+• clear(strEdtLower) - очистка нижнего поля ввода
+• clear(strEdtUpper) - очистка верхнего поля ввода
+• clearAll() - очистка всех полей ввода
+• copy(strEdtLower, strEdtUpper) - копирование из нижнего в верхнее
+• copy(strEdtUpper, strEdtLower) - копирование из верхнего в нижнее
+• concat(strEdtLower, strEdtUpper) - объединение строк (нижнее + верхнее)
+• concat(strEdtUpper, strEdtLower) - объединение строк (верхнее + нижнее)
+• move(strEdtLower, strEdtUpper) - перенос из нижнего в верхнее
+• move(strEdtUpper, strEdtLower) - перенос из верхнего в нижнее
+
+ПРИЛОЖЕНИЕ РАЗРАБОТАНО С ИСПОЛЬЗОВАНИЕМ JAVAFX

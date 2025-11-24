@@ -1,1 +1,1 @@
-rootProject.name = "lineedit"
+rootProject.name = "TestApp"
