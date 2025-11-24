@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/11.0.1"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.lineedit.controller.MainController">
+
+    <top>
+        <VBox>
+            <MenuBar>
+                <Menu text="Операции">
+                    <MenuItem text="Очистить нижнее поле" onAction="#handleClearLower"/>
+                    <MenuItem text="Очистить верхнее поле" onAction="#handleClearUpper"/>
+                    <MenuItem text="Очистить все" onAction="#handleClearAll"/>
+                    <SeparatorMenuItem/>
+                    <MenuItem text="Копировать верхнее в нижнее" onAction="#handleCopy"/>
+                    <MenuItem text="Объединить в нижнем" onAction="#handleConcat"/>
+                    <MenuItem text="Переместить в нижнее" onAction="#handleMove"/>
+                </Menu>
+            </MenuBar>
+
+            <ToolBar>
+                <Button text="Очистить нижнее" onAction="#handleClearLower"/>
+                <Button text="Очистить верхнее" onAction="#handleClearUpper"/>
+                <Button text="Очистить все" onAction="#handleClearAll"/>
+                <Separator/>
+                <Button text="Копировать" onAction="#handleCopy"/>
+                <Button text="Объединить" onAction="#handleConcat"/>
+                <Button text="Переместить" onAction="#handleMove"/>
+            </ToolBar>
+        </VBox>
+    </top>
+
+    <center>
+        <VBox spacing="15" style="-fx-padding: 15;">
+            <Label text="Верхнее поле:" style="-fx-font-weight: bold;"/>
+            <TextField fx:id="upperTextField" promptText="Введите текст..."
+                       style="-fx-pref-width: 300px;"/>
+
+            <Label text="Нижнее поле:" style="-fx-font-weight: bold; -fx-padding: 10 0 0 0;"/>
+            <TextField fx:id="lowerTextField" promptText="Введите текст..."
+                       style="-fx-pref-width: 300px;"/>
+        </VBox>
+    </center>
+
+</BorderPane>
